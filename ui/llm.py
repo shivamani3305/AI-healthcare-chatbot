@@ -1,13 +1,13 @@
 import os
 import google.generativeai as genai
 
-genai.configure(api_key="AIzaSyBXnRGajiyW6979wHxsPWAbAGvYqEH1l9E")
+genai.configure(api_key="AIzaSyDNvqzHy-V6zw42w_2PiIGciOOk-aFuKzw")
 
 
 from dotenv import load_dotenv
 
 load_dotenv()
-genai.configure(api_key=os.getenv("AIzaSyBXnRGajiyW6979wHxsPWAbAGvYqEH1l9E"))
+genai.configure(api_key=os.getenv("AIzaSyDNvqzHy-V6zw42w_2PiIGciOOk-aFuKzw"))
 
 model = genai.GenerativeModel("gemini-2.5-flash-lite")
 

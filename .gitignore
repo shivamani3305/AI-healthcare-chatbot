@@ -1,2 +1,7 @@
 .env
-my_env
+venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite3
+error_log.txt
