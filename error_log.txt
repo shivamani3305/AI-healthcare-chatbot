@@ -1,0 +1,14 @@
+Cannot read an empty file
+Traceback (most recent call last):
+  File "D:\django\mani\new_project\new_App\views.py", line 33, in upload_pdf
+    reader = PdfReader(file)
+             ^^^^^^^^^^^^^^^
+  File "D:\django\mani\my_env\Lib\site-packages\pypdf\_reader.py", line 144, in __init__
+    self._initialize_stream(stream)
+  File "D:\django\mani\my_env\Lib\site-packages\pypdf\_reader.py", line 166, in _initialize_stream
+    self.read(stream)
+  File "D:\django\mani\my_env\Lib\site-packages\pypdf\_reader.py", line 606, in read
+    self._basic_validation(stream)
+  File "D:\django\mani\my_env\Lib\site-packages\pypdf\_reader.py", line 672, in _basic_validation
+    raise EmptyFileError("Cannot read an empty file")
+pypdf.errors.EmptyFileError: Cannot read an empty file
