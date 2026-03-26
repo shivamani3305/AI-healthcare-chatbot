@@ -1,13 +1,18 @@
 import os
+from dotenv import load_dotenv
 import google.generativeai as genai
 
-genai.configure(api_key="AIzaSyDNvqzHy-V6zw42w_2PiIGciOOk-aFuKzw")
-
-
-from dotenv import load_dotenv
-
+# Load env
 load_dotenv()
-genai.configure(api_key=os.getenv("AIzaSyDNvqzHy-V6zw42w_2PiIGciOOk-aFuKzw"))
+
+# Get key
+api_key = os.getenv("GOOGLE_API_KEY")
+
+# Debug check (add temporarily)
+print("API KEY:", api_key)
+
+# Configure
+genai.configure(api_key=api_key)
 
 model = genai.GenerativeModel("gemini-2.5-flash-lite")
 
@@ -15,7 +20,7 @@ def health_assistant_response(context, user_input, conversation):
     prompt = f"""
 You are an AI Health Assistant.
 
-Rules:
+Rules:s 
 - You are NOT a doctor.
 - Use ONLY the provided database knowledge.
 - If symptoms are insufficient, ask 2–3 follow-up questions.
